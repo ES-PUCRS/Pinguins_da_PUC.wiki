@@ -1,4 +1,4 @@
-[BranchLayout]: https://github.com/ES-PUCRS/Pinguins_da_PUC/blob/documentation/img/docs/GitLayout.png#  "Branch Layout"
+[BranchLayout]: https://github.com/ES-PUCRS/Pinguins_da_PUC/blob/developer/img/docs/GitLayout.png#  "Branch Layout"
 # Branch Layout
 
 O projeto foi separado em três (3) principais branchs, sendo elas master, developer, hotfix.  
