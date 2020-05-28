@@ -1,4 +1,4 @@
-[Team]: https://github.com/ES-PUCRS/Pinguins_da_PUC/blob/documentation/img/docs/Team.png#  "Team squad"
+[Team]: https://github.com/ES-PUCRS/Pinguins_da_PUC/blob/developer/img/docs/Team.png#  "Team squad"
 
 ## Team Squad
 A equipe é formada pelos 9 integrantes
